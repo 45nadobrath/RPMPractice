@@ -1,0 +1,29 @@
+<Window x:Class="Practice05.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа 5" Height="390" Width="500">
+    <StackPanel Margin="10">
+        <StackPanel Orientation="Horizontal">
+            <StackPanel Margin="0,0,20,0">
+                <TextBlock Text="Первая машина"/>
+                <TextBox x:Name="textBoxBrand1" ToolTip="Марка" Margin="0,3"/>
+                <TextBox x:Name="textBoxCylinders1" ToolTip="Цилиндры" Margin="0,3"/>
+                <TextBox x:Name="textBoxPower1" ToolTip="Мощность" Margin="0,3"/>
+            </StackPanel>
+            <StackPanel>
+                <TextBlock Text="Вторая машина"/>
+                <TextBox x:Name="textBoxBrand2" ToolTip="Марка" Margin="0,3"/>
+                <TextBox x:Name="textBoxCylinders2" ToolTip="Цилиндры" Margin="0,3"/>
+                <TextBox x:Name="textBoxPower2" ToolTip="Мощность" Margin="0,3"/>
+            </StackPanel>
+        </StackPanel>
+        <TextBlock Text="Порядок полей: марка, цилиндры, мощность" TextWrapping="Wrap"/>
+        <Button x:Name="compareButton" Content="Сравнить машины" Click="Compare_Click" Margin="0,5"/>
+        <Button x:Name="incrementButton" Content="Увеличить мощность первой на 1" Click="Increment_Click" Margin="0,0,0,5"/>
+        <TextBlock x:Name="textResult" TextWrapping="Wrap" Margin="0,5"/>
+        <StackPanel Orientation="Horizontal">
+            <Button Content="О программе" Click="About_Click" Margin="0,0,5,0"/>
+            <Button Content="Выход" Click="Exit_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

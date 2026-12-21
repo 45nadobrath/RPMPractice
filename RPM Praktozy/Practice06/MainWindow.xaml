@@ -1,0 +1,23 @@
+<Window x:Class="Practice06.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа 6" Height="380" Width="420">
+    <StackPanel Margin="10">
+        <TextBlock Text="Марка:"/>
+        <TextBox x:Name="textBoxBrand" Margin="0,3"/>
+        <TextBlock Text="Число цилиндров:"/>
+        <TextBox x:Name="textBoxCylinders" Margin="0,3"/>
+        <TextBlock Text="Мощность:"/>
+        <TextBox x:Name="textBoxPower" Margin="0,3"/>
+        <TextBlock Text="Грузоподъёмность:"/>
+        <TextBox x:Name="textBoxCapacity" Margin="0,3"/>
+        <Button x:Name="createButton" Content="Создать грузовик" Click="Create_Click" Margin="0,5"/>
+        <Button x:Name="brandButton" Content="Изменить марку" Click="Brand_Click" Margin="0,0,0,5"/>
+        <Button x:Name="capacityButton" Content="Изменить грузоподъёмность" Click="Capacity_Click" Margin="0,0,0,5"/>
+        <TextBlock x:Name="textResult" TextWrapping="Wrap" Margin="0,5"/>
+        <StackPanel Orientation="Horizontal">
+            <Button Content="О программе" Click="About_Click" Margin="0,0,5,0"/>
+            <Button Content="Выход" Click="Exit_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

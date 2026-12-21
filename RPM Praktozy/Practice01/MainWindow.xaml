@@ -1,0 +1,12 @@
+<Window x:Class="Practice01.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа 1" Height="220" Width="400">
+    <StackPanel Margin="10">
+        <TextBlock Text="Введите целые числа через пробел:"/>
+        <TextBox x:Name="textBoxNumbers" Margin="0,5"/>
+        <Button x:Name="calculateButton" Content="Найти сумму чисел больше 5"
+                Click="Calculate_Click" Margin="0,5"/>
+        <TextBlock x:Name="textResult" Margin="0,5"/>
+    </StackPanel>
+</Window>

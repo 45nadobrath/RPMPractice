@@ -1,0 +1,36 @@
+﻿<Window x:Class="Practice15.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="№15. Проверка ввода" Width="395" SizeToContent="Height" >
+    <StackPanel Margin="10">
+        <TabControl>
+            <TabItem Header="Массив">
+                <StackPanel Margin="5">
+                    <TextBlock Text="Размер массива"/>
+                    <TextBox Text="-2"/>
+                    <TextBlock Text="Ошибка. Размер должен быть больше нуля."/>
+                    <TextBlock Text="Числа через пробел"/>
+                    <TextBox/>
+                    <Button Content="Проверить" Margin="2"/>
+                    <TextBlock Text="Сумма чисел больше 5"/>
+                    <TextBox IsReadOnly="True"/>
+                </StackPanel>
+            </TabItem>
+            <TabItem Header="Матрица">
+                <StackPanel Margin="5">
+                    <TextBlock Text="Количество строк"/>
+                    <TextBox Text="2"/>
+                    <TextBlock Text="Количество столбцов"/>
+                    <TextBox Text="а"/>
+                    <TextBlock Text="Ошибка. Введите целое число."/>
+                    <TextBox Height="60" AcceptsReturn="True"/>
+                    <Button Content="Проверить" Margin="2"/>
+                    <TextBlock Text="Номер строки"/>
+                    <TextBox IsReadOnly="True"/>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+        <Button Content="О программе" Click="About" Margin="2"/>
+        <Button Content="Выход" Click="ExitApp" Margin="2"/>
+    </StackPanel>
+</Window>

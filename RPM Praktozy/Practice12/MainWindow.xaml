@@ -1,0 +1,91 @@
+<Window x:Class="Practice12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа 12. Вариант 1" Icon="icon.ico"
+        Height="430" Width="650" ResizeMode="NoResize"
+        Background="#F3F6FA" FontFamily="Segoe UI" FontSize="14">
+    <Window.Resources>
+        <!-- Общее контекстное меню для групп исходных данных и результата. -->
+        <ContextMenu x:Key="groupMenu">
+            <MenuItem Header="Рассчитать"/>
+            <MenuItem Header="Очистить"/>
+        </ContextMenu>
+    </Window.Resources>
+    <!-- Grid делит окно на меню, рабочую область и строку состояния. -->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Menu Grid.Row="0" Background="White">
+            <MenuItem Header="Файл">
+                <MenuItem Header="Выход"/>
+            </MenuItem>
+            <MenuItem Header="О программе"/>
+        </Menu>
+
+        <!-- TabControl размещает две задачи на отдельных вкладках. -->
+        <TabControl Grid.Row="1" Margin="12" Background="White">
+            <TabItem Header="Квадрат">
+                <Grid Margin="5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <GroupBox Grid.Column="0" Header="Исходные данные" Margin="8"
+                              Padding="12" ContextMenu="{StaticResource groupMenu}">
+                        <StackPanel>
+                            <TextBlock Text="Сторона квадрата a:" Margin="0,5"/>
+                            <TextBox Height="30" Padding="5"
+                                     ToolTip="Введите положительную длину стороны"/>
+                            <Button Content="Рассчитать" Margin="0,15,0,5" Padding="8,5"
+                                    Background="#DCEBFA" Cursor="Hand"/>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Grid.Column="1" Header="Результат" Margin="8"
+                              Padding="12" ContextMenu="{StaticResource groupMenu}">
+                        <Border Background="#F3F6FA" Padding="12" MinHeight="90">
+                            <TextBlock Text="Здесь появится результат" TextWrapping="Wrap"
+                                       VerticalAlignment="Center"/>
+                        </Border>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+
+            <TabItem Header="Трёхзначное число">
+                <Grid Margin="5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <GroupBox Grid.Column="0" Header="Исходные данные" Margin="8"
+                              Padding="12" ContextMenu="{StaticResource groupMenu}">
+                        <StackPanel>
+                            <TextBlock Text="Трёхзначное число:" Margin="0,5"/>
+                            <TextBox Height="30" Padding="5"
+                                     ToolTip="Введите число от 100 до 999"/>
+                            <Button Content="Рассчитать" Margin="0,15,0,5" Padding="8,5"
+                                    Background="#DCEBFA" Cursor="Hand"/>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Grid.Column="1" Header="Результат" Margin="8"
+                              Padding="12" ContextMenu="{StaticResource groupMenu}">
+                        <Border Background="#F3F6FA" Padding="12" MinHeight="90">
+                            <TextBlock Text="Здесь появится результат" TextWrapping="Wrap"
+                                       VerticalAlignment="Center"/>
+                        </Border>
+                    </GroupBox>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+        <!-- Строка состояния содержит три текстовых элемента. -->
+        <StatusBar Grid.Row="2" Background="#E4EAF2">
+            <StatusBarItem><TextBlock Text="Задания 1–2"/></StatusBarItem>
+            <StatusBarItem><TextBlock Text="Дата"/></StatusBarItem>
+            <StatusBarItem><TextBlock Text="Время"/></StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>
